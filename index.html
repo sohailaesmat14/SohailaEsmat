@@ -25,11 +25,11 @@
         </div>
         <nav>
             <ul class="nav-links">
-                <li><a href="#my-story">My Story</a></li>
                 <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#experience">Work Experience</a></li>
+                <li><a href="#Education">Education</a></li>
                 <li><a href="#certifications">Certifications & Training</a></li>
+                <li><a href="#experience">Work Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#expanding-journey">Little Wins</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -62,9 +62,8 @@
             </div>
 
          </section> <!-- hero -->
-
-         <section id="my-story" class="fade-in-section" style="padding: 60px 20px; text-align: center;">
-            <h2>My Story</h2>
+         <section id="about" class="fade-in-section" style="padding: 60px 20px; text-align: center;">
+            <h2>About Me</h2>
             <p style="margin-bottom: 30px; color: #aaa;">A brief look into my journey and passion for software engineering.</p>
             
             <div class="video-container" style="max-width: 800px; margin: 0 auto; border-radius: 15px; overflow: hidden; box-shadow: 0 8px 20px rgba(0,0,0,0.2);">
@@ -75,8 +74,8 @@
             </div>
         </section>
 
-        <section id="about">
-            <h2>About Me</h2>
+        <section id="Education">
+            <h2>Education</h2>
                 
             <div class="education-showcase" id="education-showcase">
                 
@@ -114,45 +113,88 @@
                     </div>
                 </div>
             </div>
-         </section><!-- about -->
+         </section><!-- education -->
 
-        <section id="projects">
-            <h2>Featured Projects</h2>
-            <div class="projects-grid">
+         <section>
+            <div id="companies" role="group" aria-label="Where I trained and worked">
+                <p class="logo-title">Where I've trained and worked</p>
+                <div class="logo-strip">
+                    <ul class="logo-group">
+                        <li><img src="./resources/aiet-logo.jpg" alt="AIET"></li>
+                        <li><img src="./resources/iti-logo.png" alt="ITI"></li>
+                        <li><img src="./resources/sprints-logo.jpg" alt="sprints"></li>
+                        <li><img src="./resources/ITIDA-logo.jpg" alt="ITIDA"></li>
+                        <li><img src="./resources/ALX-logo.jpg" alt="ALX"></li>
+                        <li><img src="./resources/ITIDAGIGS-logo.jpg" alt="ITIDA GIGS"></li>
+                        <li><img src="./resources/innoveEgypt-logo.jpg" alt="innoveEgypt"></li>
+                        <li><img src="./resources/ischool-logo.png" alt="iSchool"></li>
+                        <li><img src="./resources/RcJudge-logo.jpg" alt="ORCE"></li>
+                        <li><img src="./resources/megaminds-logo.jpg" alt="Mega Minds Academy"></li>
+                        <li><img src="./resources/RoboPlanet-logo.jpg" alt="Robo Planet Academy"></li>
+                    </ul>
+                </div>
+            </div>
+         </section>
+
+          <section id="certifications">
+            <h2>Certifications & Training</h2>
+            <div class="certifications-grid">
                 
-                <article class="project-card">
-                    <div class="project-info">
-                        <h3>Global Vehicle Sales Analytics</h3>
-                        <div class="edu-card-image">
-                            <img src="./resources/Proj (2).png" alt="1st project">
-                        </div>
-                        <br>
-                        <a href="https://github.com/sohailaesmat14/Global-Vehicle-Sales-Analytics" style="color:var(--accent-color)">View Code <i class="fab fa-github"></i></a>
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="./resources/innov1.jpg" alt="InnovEgypt Certificate">
                     </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-info">
-                        <h3>Retail Sales Dashboard PowerBI</h3>
-                        <div class="edu-card-image" style="object-fit: contain; ">
-                            <img src="./resources/Proj (1).png" alt="2nd Project">
+                    <div class="cert-content">
+                        <div class="edu-header-row">
+                            <img src="./resources/innoveEgypt-logo.jpg" class="edu-small-logo" alt="innoveEgypt Logo">
+                            <h3>InnovEgypt</h3>
                         </div>
-                        <br>
-                        <a href="https://github.com/sohailaesmat14/Retail-Sales-Dashboard-PowerBI" style="color:var(--accent-color)">View Code <i class="fab fa-github"></i></a>
+                        <p class="cert-highlight">Innovation and Entrepreneurship Program</p>
+                        <span class="cert-date">July 2026</span>
+                        <a href="https://lnkd.in/p/ePwZKUTt" target="_blank" class="btn-small">
+                            View Certificate <i class="fas fa-external-link-alt"></i>
+                        </a>
                     </div>
-                </article>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="./resources/comingsoon.jpg" alt="InnovEgypt Certificate">
+                    </div>
+                    <div class="cert-content">
+                        <div class="edu-header-row">
+                            <img src="./resources/sprints-logo.jpg" class="edu-small-logo" alt="sprints Logo">
+                            <h3>Data Analyst</h3>
+                        </div>
+                        <p class="cert-highlight">Data Analysis Program</p>
+                        <span class="cert-date">Nov 2026</span>
+                        <a href="#" target="_blank" class="btn-small">
+                            View Certificate <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="cert-card">
+                    <div class="cert-image">
+                        <img src="./resources/comingsoon.jpg" alt="InnovEgypt Certificate">
+                    </div>
+                    <div class="cert-content">
+                        <div class="edu-header-row">
+                            <img src="./resources/ITIDAGIGS-logo.jpg" class="edu-small-logo" alt="ITIDAGIGS Logo">
+                            <h3>Data Analysis freelancer</h3>
+                        </div>
+                        <p class="cert-highlight">Gigs Program with ITIDA</p>
+                        <span class="cert-date">Dec 2026</span>
+                        <a href="#" target="_blank" class="btn-small">
+                            View Certificate <i class="fas fa-external-link-alt"></i>
+                        </a>
+                    </div>
+                </div>
 
-            </div>
-            </div>
-
-            <div class="view-more-container">
-                <a href="https://github.com/sohailaesmat14" target="_blank" class="btn">
-                    View More on GitHub <i class="fab fa-github"></i>
-                </a>
             </div>
         </section>
 
-        <section id="experience">
+         <section id="experience">
             <h2>Work Experience</h2>
             <div class="experience-container">
 
@@ -177,7 +219,7 @@
                         </a>
                     </div>
                     <div class="exp-visual">
-                        <img src="./resources/teaching-ischool.jpg" alt="Teaching Coding">
+                        <img src="./resources/ischool3.jpg" alt="Teaching Coding">
                     </div>
                 </div>
 
@@ -257,39 +299,125 @@
             </div>
         </section><!-- experience -->
 
-        <section id="certifications">
-            <h2>Certifications & Training</h2>
-            <div class="certifications-grid">
+        <section id="projects">
+            <h2>Featured Projects</h2>
+            <div class="projects-grid">
                 
-                <div class="cert-card">
-                    <div class="cert-image">
-                        <img src="./resources/innov1.jpg" alt="InnovEgypt Certificate">
+                <article class="project-card" data-url="https://github.com/sohailaesmat14/Global-Vehicle-Sales-Analytics">
+                    <div class="project-info">
+                        <h3>Global Vehicle Sales Analytics</h3>
+                        <div class="edu-card-image">
+                            <img src="./resources/Proj (2).png" alt="1st project">
+                        </div>
                     </div>
-                    <div class="cert-content">
-                        <h3>InnovEgypt</h3>
-                        <p class="cert-highlight">Innovation and Entrepreneurship Program</p>
-                        <span class="cert-date">July 2026</span>
-                        <a href="https://lnkd.in/p/ePwZKUTt" target="_blank" class="btn-small">
-                            View Certificate <i class="fas fa-external-link-alt"></i>
-                        </a>
+                    <div class="card-tools">
+                        <span>Power BI</span>
+                        <span>DAX</span>
+                        <span>Power Query</span>
                     </div>
-                </div>
+                </article>
+
+                <article class="project-card" data-url="https://github.com/sohailaesmat14/Retail-Sales-Dashboard-PowerBI">
+                    <div class="project-info">
+                        <h3>Retail Sales Dashboard PowerBI</h3>
+                        <div class="edu-card-image" style="object-fit: contain; ">
+                            <img src="./resources/Proj (1).png" alt="2nd Project">
+                        </div>
+                    </div>
+                    <div class="card-tools">
+                        <span>Power BI</span>
+                        <span>DAX</span>
+                        <span>Power Query</span>
+                        <span>KPIs</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-url="https://github.com/sohailaesmat14/Salamtak-Pharmacies-H1-2026-Sales-Analytics-Excel-">
+                    <div class="project-info">
+                        <h3>Sales Analytics of Salamtak Pharmacies (Excel)</h3>
+                        <div class="edu-card-image" style="object-fit: contain; ">
+                            <img src="./resources/Proj (3).png" alt="3nd Project">
+                        </div>
+                    </div>
+                    <div class="card-tools">
+                        <span>Microsoft Excel 365</span>
+                        <span>Power Query</span>
+                        <span>Power Pivot</span>
+                        <span>Data Model</span>
+                        <span>DAX measures</span>
+                    </div>
+                </article>
+
+                <article class="project-card" data-url="https://github.com/sohailaesmat14/Web-Scraping-and-Analysis-of-Job-Postings">
+                    <div class="project-info">
+                        <h3> Wuzzuf Job Market Web Scraper </h3>
+                        <div class="edu-card-image" style="object-fit: contain; ">
+                            <img src="./resources/Proj (4).png" alt="3nd Project">
+                        </div>
+                    </div>
+                    <div class="card-tools">
+                        <span>Web Scraping</span>
+                        <span>visualization</span>
+                        <span>Python</span>
+                        <span>Selenium</span>
+                    </div>
+                </article>
 
             </div>
+
+            <div class="view-more-container">
+                <a href="https://github.com/sohailaesmat14" target="_blank" class="btn">
+                    View More on GitHub <i class="fab fa-github"></i>
+                </a>
+            </div>
         </section>
+       
 
         <section id="skills">
             <h2>Skills</h2>
-            <div class="skills-grid">
-                <span class="skill-tag">SQL Server</span>
-                <span class="skill-tag">Power BI & DAX</span>
-                <span class="skill-tag">Data Warehousing</span>
-                <span class="skill-tag">ETL / ELT Processes</span>
-                <span class="skill-tag">Snowflake</span>
-                <span class="skill-tag">Data Modeling</span>
-                <span class="skill-tag">Microsoft Dynamics CRM</span>
-                <span class="skill-tag">Git & GitHub</span>
-                <span class="skill-tag">Presentation & Storytelling</span>
+            <div class="skills-list">
+                <div class="skill-group">
+                    <h3>Data Analysis &amp; BI</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Power BI (DAX, Power Query, Data Modeling)</span>
+                        <span class="skill-tag">KPI Analysis</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Advanced Excel</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Data Cleaning</span>
+                        <span class="skill-tag">EDA</span>
+                        <span class="skill-tag">Data Visualization</span>
+                        <span class="skill-tag">Pivot Tables</span>
+                        <span class="skill-tag">Power Query</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Databases &amp; ETL</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">SQL Server</span>
+                        <span class="skill-tag">SSIS</span>
+                        <span class="skill-tag">SSAS</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Programming</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Python (Pandas, NumPy, Matplotlib)</span>
+                        <span class="skill-tag">SQL</span>
+                    </div>
+                </div>
+                <div class="skill-group">
+                    <h3>Soft Skills</h3>
+                    <div class="skill-items">
+                        <span class="skill-tag">Statistical Thinking</span>
+                        <span class="skill-tag">Presentation Skills</span>
+                        <span class="skill-tag">Data Storytelling</span>
+                        <span class="skill-tag">Stakeholder Communication</span>
+                        <span class="skill-tag">Project Management</span>
+                    </div>
+                </div>
             </div>
         </section><!-- skills -->
 
